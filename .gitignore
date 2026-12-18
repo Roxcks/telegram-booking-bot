@@ -1,0 +1,27 @@
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Секреты и переменные окружения
+.env
+.env.*
+!.env.example
+
+# Локальная база данных SQLite
+data/*.db
+data/*.db-journal
+data/*.db-wal
+*.sqlite3
+
+# Бинарники туннелей
+cloudflared.exe
+ngrok.exe
+
+# Настройки редактора и системные файлы
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
